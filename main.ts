@@ -58,8 +58,15 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Cycle 2 sharpening (measured): inserted "after a month of
+// thirst," (108 -> 134 chars). The duration makes neglect concrete
+// at C1 (repairing the implication-only risk that capped family G)
+// and adds a counted plant-life detail at C3 (thirst duration),
+// while the courtesy opener and bequest consequence are preserved
+// verbatim. Rejected "my best leaves" ("good leaves" is the
+// plant's own valuation, C5).
 const entry =
-  "Please don't trouble yourself: I've left my good leaves to the spider plant, since it at least checks on me.";
+  "Please don't trouble yourself: after a month of thirst, I've left my good leaves to the spider plant, since it at least checks on me.";
 
 if (entry.length < 1 || entry.length > 200 || !entry.trim()) {
   throw new Error("entry violates the 1-200 char gate");
